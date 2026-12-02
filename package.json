@@ -1,0 +1,16 @@
+{
+  "name": "turkce-hece",
+  "version": "1.0.0",
+  "description": "Türkçe sözcükleri hecelerine ayırır, hece sayar. Bağımlılıksız. / Zero-dependency Turkish syllabifier.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["turkish", "türkçe", "hece", "heceleme", "syllable", "syllabification", "hyphenation", "nlp"],
+  "homepage": "https://2w.com.tr",
+  "repository": { "type": "git", "url": "git+https://github.com/ferhalemre/turkce-hece.git" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
